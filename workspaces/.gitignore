@@ -1,0 +1,9 @@
+# Ignore all workspace folders — folder names are sensitive information.
+*
+
+# Keep this file so the rules are tracked.
+!.gitignore
+
+# Keep the example workspace — it contains no real data and serves as a template.
+!example/
+!example/**
